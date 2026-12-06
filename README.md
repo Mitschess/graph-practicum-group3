@@ -8,3 +8,4 @@ Colab
 
 LMIS Tree: https://colab.research.google.com/drive/1EDPEVZmhnxEtuFUVV8hOttAml69Wwb4J
 
+Knight's Tour: https://colab.research.google.com/drive/1BmZhQtnTG2Eksam_PpNtxfRgWZ8sNmlL?usp=sharing
